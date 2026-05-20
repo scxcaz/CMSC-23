@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "578555366230",
+    "project_id": "cmsc23-expense-tracker-fbc1a",
+    "storage_bucket": "cmsc23-expense-tracker-fbc1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578555366230:android:bcbeffaa560dac3f0a64f7",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUNY-8OV4AbxNHK40RmotWuJhO6NSSNcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578555366230:android:738a1cd80e6d76a20a64f7",
+        "android_client_info": {
+          "package_name": "com.seancastillo.cmsc23.expensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUNY-8OV4AbxNHK40RmotWuJhO6NSSNcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
