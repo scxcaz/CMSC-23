@@ -2,7 +2,7 @@
 
 This repository is a personal archive of my selected projects from **CMSC 23: Mobile Computing**.
 
-It contains copies of my Flutter mobile development exercises, organized in one place for backup, reference, and future review. These projects cover different parts of mobile app development, including state management, navigation, device feature integration, data persistence, Firebase, and user authentication.
+It contains copies of my Flutter mobile development exercises and final project work, organized in one place for backup, reference, and future review. These projects cover different parts of mobile app development, including state management, navigation, device feature integration, data persistence, Firebase, user authentication, Firestore, Firebase Storage, and team-based app development.
 
 ## Projects Included
 
@@ -30,6 +30,12 @@ A Firebase-powered Flutter expense tracking application with user authentication
 
 The app allows users to sign up, sign in, sign out, and manage their own expense records. Expenses are stored in Cloud Firestore and linked to the signed-in user, so each account only sees its own records. This project includes Firebase Authentication, Firestore data persistence, CRUD operations, validation, providers, and a polished minimalist UI.
 
+### Elbi Food Sharing App
+
+A Flutter and Firebase food sharing application created as the CMSC 23 final team project.
+
+The app is designed to support community-based food sharing through user authentication, profile management, pantry posting, community pantry browsing, notification settings, QR-related features, location-aware functionality, and Firestore-backed data persistence. This project served as a larger integration-focused application that combined Firebase Authentication, Cloud Firestore, Firebase Storage, Provider state management, image handling, and multi-screen Flutter navigation.
+
 ## Repository Structure
 
 ```text
@@ -49,19 +55,24 @@ CMSC-23/
   ExpenseTracker/
     my_app/
     README.md
+
+  ElbiFoodSharingApp/
+    my_app/
+    README.md
 ```
 
-Each project folder contains its own Flutter application inside `my_app/`, along with the original project README for that exercise.
+Each project folder contains its own Flutter application inside `my_app/`, along with the original project README for that exercise or project.
 
 ## Tech Stack
 
-- Flutter
-- Dart
-- Provider
-- Firebase Authentication
-- Cloud Firestore
-- Android device APIs
-- Flutter plugins for contacts, camera, audio, sensors, and location
+* Flutter
+* Dart
+* Provider
+* Firebase Authentication
+* Cloud Firestore
+* Firebase Storage
+* Android device APIs
+* Flutter plugins for contacts, camera, audio, sensors, location, and QR-related functionality
 
 ## How to Run a Project
 
@@ -87,8 +98,10 @@ flutter run
 
 For projects that use Android device features, running on a physical Android phone is recommended.
 
+For Firebase-based projects, make sure the required Firebase configuration files are present before running the app.
+
 ## Notes
 
-This repository is for personal backup and organization. The projects were originally created as separate course exercises, but this repository gathers selected final versions in one place.
+This repository is for personal backup and organization. The projects were originally created as separate course exercises and project repositories, but this repository gathers selected final versions in one place.
 
-Some generated Flutter files and local machine-specific files are ignored through the root `.gitignore` to keep the repository cleaner. Firebase-related Android setup files needed for the Expense Tracker app are kept so the project can still run properly after cloning.
+Some generated Flutter files and local machine-specific files are ignored through the root `.gitignore` to keep the repository cleaner. Firebase-related Android setup files needed for the Firebase-based apps are kept so the projects can still run properly after cloning.
